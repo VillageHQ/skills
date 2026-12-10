@@ -1,0 +1,20 @@
+{
+  "name": "village",
+  "owner": {
+    "name": "Village"
+  },
+  "metadata": {
+    "description": "Skills for running Village in Claude, with the Village connector"
+  },
+  "plugins": [
+    {
+      "name": "village-outreach-project",
+      "description": "Run a Village project in Claude: one outreach goal becomes a screened shortlist, the warmest intro path to each person, and a drafted ask for every one.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/village-outreach-project"
+      ]
+    }
+  ]
+}
