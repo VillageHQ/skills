@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "village",
+  "version": "1.0.0",
+  "description": "Find the warmest intro path to anyone through your network, search and enrich people and companies, and run outreach projects, through Village's hosted MCP server.",
+  "author": {
+    "name": "Village",
+    "url": "https://village.ai"
+  },
+  "homepage": "https://docs.village.ai/api-reference/mcp",
+  "repository": "https://github.com/VillageHQ/skills",
+  "license": "MIT",
+  "keywords": [
+    "warm-intros",
+    "networking",
+    "people-search",
+    "enrichment",
+    "email-finder",
+    "prospecting",
+    "recruiting",
+    "fundraising",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "village": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

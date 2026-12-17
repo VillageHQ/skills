@@ -38,3 +38,11 @@ In Claude Code:
 ## 3. Start a project
 
 Ask Claude something like: "Start a Village project: find 20 seed investors for our climate startup."
+
+## Other agents (Hermes and any Agent Plugins host)
+
+This repo is also a portable [Agent Plugin](https://agent-plugins.org): `plugin.json`, `mcp.json` (the Village MCP server) and `skills/`. In Hermes Agent, sign in to Village once after installing the plugin:
+
+```
+hermes mcp add village --url https://mcp.village.ai/mcp --auth oauth
+```
