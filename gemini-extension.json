@@ -1,0 +1,11 @@
+{
+  "name": "village",
+  "version": "1.0.0",
+  "description": "Find the warmest intro path to anyone through your network, search and enrich people and companies, find work emails, and run outreach projects, through Village's hosted MCP server.",
+  "mcpServers": {
+    "village": {
+      "type": "http",
+      "url": "https://mcp.village.ai/mcp"
+    }
+  }
+}
