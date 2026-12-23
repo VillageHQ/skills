@@ -46,3 +46,13 @@ This repo is also a portable [Agent Plugin](https://agent-plugins.org): `plugin.
 ```
 hermes mcp add village --url https://mcp.village.ai/mcp --auth oauth
 ```
+
+## Gemini CLI
+
+This repo is also a Gemini CLI extension (`gemini-extension.json`): it adds the Village MCP server and the skill.
+
+```
+gemini extensions install https://github.com/VillageHQ/skills
+```
+
+Then start `gemini` and run `/mcp auth village` once to sign in to Village.
